@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>강노경 | 프론트엔드 개발자</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Noto Sans KR', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans">
+
+  <!-- Header -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#hero" class="text-xl font-bold text-cyan-400 tracking-tight">강노경</a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#about" class="text-slate-300 hover:text-cyan-400 transition-colors duration-200 text-sm font-medium">About</a>
+        <a href="#skills" class="text-slate-300 hover:text-cyan-400 transition-colors duration-200 text-sm font-medium">Skills</a>
+        <a href="#projects" class="text-slate-300 hover:text-cyan-400 transition-colors duration-200 text-sm font-medium">Projects</a>
+        <a href="#contact" class="px-4 py-1.5 border border-cyan-500/50 text-cyan-400 rounded-full text-sm font-medium hover:bg-cyan-500/10 hover:border-cyan-400 transition-all duration-200">Contact</a>
+      </nav>
+
+      <!-- Hamburger -->
+      <button id="menu-btn" class="md:hidden p-2" aria-label="메뉴 열기">
+        <span class="hamburger-line block w-6 h-0.5 bg-slate-300 mb-1.5 transition-all duration-300"></span>
+        <span class="hamburger-line block w-6 h-0.5 bg-slate-300 mb-1.5 transition-all duration-300"></span>
+        <span class="hamburger-line block w-6 h-0.5 bg-slate-300 transition-all duration-300"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-800/95 backdrop-blur-md border-t border-slate-700/50">
+      <nav class="max-w-6xl mx-auto px-6 py-5 flex flex-col gap-1">
+        <a href="#about" class="mobile-nav-link text-slate-300 hover:text-cyan-400 transition-colors py-3 border-b border-slate-700/30">About</a>
+        <a href="#skills" class="mobile-nav-link text-slate-300 hover:text-cyan-400 transition-colors py-3 border-b border-slate-700/30">Skills</a>
+        <a href="#projects" class="mobile-nav-link text-slate-300 hover:text-cyan-400 transition-colors py-3 border-b border-slate-700/30">Projects</a>
+        <a href="#contact" class="mobile-nav-link text-slate-300 hover:text-cyan-400 transition-colors py-3">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center px-6 pt-20">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950/30 pointer-events-none"></div>
+    <div class="relative max-w-4xl mx-auto text-center fade-in-hero">
+      <p class="text-cyan-400 text-sm font-medium tracking-widest uppercase mb-4">Frontend Developer</p>
+      <h1 class="text-6xl md:text-8xl font-bold mb-6 leading-tight">
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-sky-300">강노경</span>
+      </h1>
+      <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+        전자공학을 전공하고 현재 프론트엔드 개발을 하고 있는 5년차 개발자입니다.<br class="hidden md:block">
+        하드웨어부터 웹까지, 폭넓은 기술 스택을 보유하고 있습니다.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#projects" class="px-8 py-3.5 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold rounded-full transition-all duration-200 hover:shadow-lg hover:shadow-cyan-500/30">
+          프로젝트 보기
+        </a>
+        <a href="#contact" class="px-8 py-3.5 border border-cyan-500/50 hover:border-cyan-400 text-cyan-400 font-semibold rounded-full transition-all duration-200 hover:bg-cyan-500/10">
+          연락하기
+        </a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="section-fade">
+        <h2 class="text-3xl font-bold mb-2">About <span class="text-cyan-400">Me</span></h2>
+        <div class="w-12 h-0.5 bg-cyan-400 mb-12"></div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="section-fade">
+          <p class="text-slate-300 leading-relaxed mb-5">
+            안녕하세요! 저는 <span class="text-cyan-400 font-semibold">전자공학</span>을 전공한 후 프론트엔드 개발자로 성장한
+            <span class="text-cyan-400 font-semibold">5년차 개발자</span>입니다.
+          </p>
+          <p class="text-slate-300 leading-relaxed mb-5">
+            회로 설계부터 웹 서비스까지, 하드웨어와 소프트웨어를 아우르는 폭넓은 경험을 바탕으로
+            문제를 다양한 관점에서 바라보고 해결합니다.
+          </p>
+          <p class="text-slate-300 leading-relaxed">
+            사용자 경험을 최우선으로 생각하며, 깔끔하고 효율적인 코드 작성을 지향합니다.
+          </p>
+        </div>
+        <div class="section-fade grid grid-cols-2 gap-4">
+          <div class="stat-card bg-slate-800 rounded-2xl p-5 border border-slate-700/50">
+            <p class="text-4xl font-bold text-cyan-400 mb-1">5+</p>
+            <p class="text-slate-400 text-sm">년간의 개발 경험</p>
+          </div>
+          <div class="stat-card bg-slate-800 rounded-2xl p-5 border border-slate-700/50">
+            <p class="text-4xl font-bold text-cyan-400 mb-1">9+</p>
+            <p class="text-slate-400 text-sm">보유 기술 스택</p>
+          </div>
+          <div class="stat-card bg-slate-800 rounded-2xl p-5 border border-slate-700/50">
+            <p class="text-2xl font-bold text-cyan-400 mb-1">HW</p>
+            <p class="text-slate-400 text-sm">하드웨어 전공 배경</p>
+          </div>
+          <div class="stat-card bg-slate-800 rounded-2xl p-5 border border-slate-700/50">
+            <p class="text-2xl font-bold text-cyan-400 mb-1">FE</p>
+            <p class="text-slate-400 text-sm">프론트엔드 전문</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24 px-6 bg-slate-800/20">
+    <div class="max-w-4xl mx-auto">
+      <div class="section-fade">
+        <h2 class="text-3xl font-bold mb-2">Tech <span class="text-cyan-400">Skills</span></h2>
+        <div class="w-12 h-0.5 bg-cyan-400 mb-12"></div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Web / Software -->
+        <div class="section-fade bg-slate-800 rounded-2xl p-7 border border-slate-700/50">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-9 h-9 rounded-xl bg-cyan-500/15 flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-base">웹 / 소프트웨어</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge">HTML</span>
+            <span class="skill-badge">CSS</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">C / C++</span>
+            <span class="skill-badge">Java</span>
+            <span class="skill-badge">Python</span>
+          </div>
+        </div>
+
+        <!-- Hardware / Electronics -->
+        <div class="section-fade bg-slate-800 rounded-2xl p-7 border border-slate-700/50">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-9 h-9 rounded-xl bg-sky-500/15 flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-base">하드웨어 / 전자</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge-hw">전자 CAD</span>
+            <span class="skill-badge-hw">아날로그 회로</span>
+            <span class="skill-badge-hw">디지털 회로</span>
+            <span class="skill-badge-hw">FPGA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="section-fade">
+        <h2 class="text-3xl font-bold mb-2">Pro<span class="text-cyan-400">jects</span></h2>
+        <div class="w-12 h-0.5 bg-cyan-400 mb-12"></div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- Card 1 -->
+        <div class="section-fade project-card bg-slate-800 rounded-2xl overflow-hidden border border-slate-700/50">
+          <div class="h-44 bg-gradient-to-br from-cyan-500/20 to-sky-600/10 flex items-center justify-center">
+            <svg class="w-14 h-14 text-cyan-400/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-base mb-2">프로젝트 1</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">프로젝트 설명을 여기에 입력하세요. 어떤 기술을 사용했고 어떤 문제를 해결했는지 작성합니다.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag-cyan">HTML</span>
+              <span class="tag-cyan">CSS</span>
+              <span class="tag-cyan">JS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="section-fade project-card bg-slate-800 rounded-2xl overflow-hidden border border-slate-700/50">
+          <div class="h-44 bg-gradient-to-br from-sky-500/20 to-blue-600/10 flex items-center justify-center">
+            <svg class="w-14 h-14 text-sky-400/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-base mb-2">프로젝트 2</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">프로젝트 설명을 여기에 입력하세요. 어떤 기술을 사용했고 어떤 문제를 해결했는지 작성합니다.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag-sky">Python</span>
+              <span class="tag-sky">Java</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="section-fade project-card bg-slate-800 rounded-2xl overflow-hidden border border-slate-700/50">
+          <div class="h-44 bg-gradient-to-br from-indigo-500/20 to-cyan-600/10 flex items-center justify-center">
+            <svg class="w-14 h-14 text-indigo-400/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+            </svg>
+          </div>
+          <div class="p-5">
+            <h3 class="font-semibold text-base mb-2">프로젝트 3</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-4">프로젝트 설명을 여기에 입력하세요. 어떤 기술을 사용했고 어떤 문제를 해결했는지 작성합니다.</p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag-indigo">전자 CAD</span>
+              <span class="tag-indigo">FPGA</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6 bg-slate-800/20">
+    <div class="max-w-2xl mx-auto text-center">
+      <div class="section-fade">
+        <h2 class="text-3xl font-bold mb-2">Get in <span class="text-cyan-400">Touch</span></h2>
+        <div class="w-12 h-0.5 bg-cyan-400 mx-auto mb-6"></div>
+        <p class="text-slate-400 mb-10 leading-relaxed">
+          새로운 기회나 협업에 항상 열려 있습니다.<br>편하게 연락해 주세요!
+        </p>
+        <a href="mailto:peterpan1121@gmail.com"
+           class="inline-flex items-center gap-3 px-8 py-4 bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-semibold rounded-full transition-all duration-200 hover:shadow-xl hover:shadow-cyan-500/30 text-base">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          peterpan1121@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto text-center text-slate-500 text-sm">
+      <p>© 2026 강노경. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
